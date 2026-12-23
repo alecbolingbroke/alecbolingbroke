@@ -6,6 +6,7 @@ import { Cursor } from "@/components/cursor";
 import { LoadBlur } from "@/components/load-blur";
 import { Nav } from "@/components/nav";
 import { Footer } from "@/components/footer";
+import { Analytics } from "@/components/analytics";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -57,6 +58,7 @@ export default function RootLayout({
               "setTimeout(function(){if(document.documentElement.dataset.hydrated==='true')return;document.querySelectorAll('.reveal').forEach(function(n){n.style.opacity='1';n.style.filter='none'})},4000)",
           }}
         />
+        <Analytics />
         <Cursor />
         <SmoothScroll>
           <LoadBlur>
