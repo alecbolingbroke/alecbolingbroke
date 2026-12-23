@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 
 // PostHog project token for alecbolingbroke.com. It is public by design (every visitor's browser sees it).
-const POSTHOG_TOKEN = "";
+const POSTHOG_TOKEN = "phc_ufk7XPD3Yi9HhQRWJV7VQsppSTXfAJ3bWqW3TivzBkF3";
 
 /**
  * Page views and clicks to PostHog, cookieless: nothing is stored in the visitor's browser, so no consent
